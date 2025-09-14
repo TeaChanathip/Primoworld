@@ -1,6 +1,8 @@
 // The function returns sorted array by ascending.
 // Given collection_1, collection_3 already sorted from min(0) to max
 //       collection_2 already sorted from max to min(0)
+// Time complexity = O(n)
+// Note: I use 'number' instead of 'Int32Array' for the ease of development
 export function merge(
   collection_1: number[],
   collection_2: number[],
@@ -38,8 +40,6 @@ export function merge(
     if (min_collection == 1) pt_1 += 1;
     if (min_collection == 2) pt_2 -= 1;
     if (min_collection == 3) pt_3 += 1;
-
-    console.log(min_collection);
   }
 
   return sorted_collection;
