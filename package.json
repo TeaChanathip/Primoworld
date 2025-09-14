@@ -1,0 +1,22 @@
+{
+  "name": "primoworld_test",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@babel/preset-env": "^7.28.3",
+    "@babel/preset-typescript": "^7.27.1",
+    "@types/jest": "^30.0.0",
+    "@types/node": "^24.3.3",
+    "babel-jest": "^30.1.2",
+    "jest": "^30.1.3",
+    "typescript": "^5.9.2"
+  }
+}
